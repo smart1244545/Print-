@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Quick Print | Premium Xerox & Printing</title>
+
+<meta name="description" content="Quick Print - Xerox, Printout, Lamination, Scan, Binding & Online Services">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0d1117;
+color:#fff;
+overflow-x:hidden;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.65);
+backdrop-filter:blur(15px);
+z-index:1000;
+transition:.4s;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#00e5ff;
+}
+
+nav a{
+text-decoration:none;
+color:#fff;
+margin-left:28px;
+font-size:17px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00e5ff;
+}
+
+.hero{
+
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.7)),
+url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1800") center/cover;
+
+}
+
+.hero h1{
+
+font-size:65px;
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:20px;
+max-width:800px;
+margin:auto;
+color:#ddd;
+
+}
+
+.btn{
+
+display:inline-block;
+margin-top:35px;
+padding:16px 40px;
+background:#00e5ff;
+color:#000;
+text-decoration:none;
+border-radius:50px;
+font-weight:bold;
+transition:.4s;
+
+}
+
+.btn:hover{
+
+transform:translateY(-6px);
+background:#fff;
+
+}
+
+section{
+
+padding:100px 8%;
+
+}
+
+.title{
+
+font-size:42px;
+margin-bottom:40px;
+text-align:center;
+color:#00e5ff;
+
+}
+
+.services{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+
+}
+
+.card{
+
+background:#161b22;
+padding:35px;
+border-radius:18px;
+transition:.4s;
+text-align:center;
+border:1px solid rgba(255,255,255,.08);
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+box-shadow:0 15px 35px rgba(0,229,255,.3);
+
+}
+
+.card h3{
+
+margin:20px 0;
+
+}
+
+.card p{
+
+color:#bbb;
+
+}
+
+.about{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+
+}
+
+.about img{
+
+width:100%;
+border-radius:20px;
+
+}
+
+.about p{
+
+font-size:18px;
+line-height:1.8;
+
+}
+
+.stats{
+
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+margin-top:50px;
+
+}
+
+.stat{
+
+background:#161b22;
+padding:30px;
+border-radius:15px;
+text-align:center;
+
+}
+
+.stat h2{
+
+font-size:38px;
+color:#00e5ff;
+
+}
+
+.contact-wrap{
+
+display:grid;
+grid-template-columns:1fr 1.2fr;
+gap:35px;
+margin-top:35px;
+align-items:start;
+
+}
+
+.contact-form{
+
+background:linear-gradient(180deg,#161b22,#12161d);
+border:1px solid rgba(0,229,255,.18);
+border-radius:20px;
+padding:40px;
+position:relative;
+overflow:hidden;
+
+}
+
+.contact-form::before{
+
+content:"";
+position:absolute;
+top:-60px;
+right:-60px;
+width:180px;
+height:180px;
+background:#00e5ff;
+opacity:.12;
+filter:blur(50px);
+border-radius:50%;
+
+}
+
+.contact-form h3{
+
+font-size:26px;
+margin-bottom:8px;
+color:#fff;
+
+}
+
+.contact-form .sub{
+
+color:#9aa4ad;
+font-size:15px;
+margin-bottom:30px;
+
+}
+
+.form-group{
+
+position:relative;
+margin-bottom:26px;
+
+}
+
+.form-group input,
+.form-group textarea{
+
+width:100%;
+background:#0d1117;
+border:1px solid rgba(255,255,255,.12);
+border-radius:12px;
+padding:16px 16px;
+color:#fff;
+font-family:'Poppins',sans-serif;
+font-size:15px;
+outline:none;
+transition:.3s;
+
+}
+
+.form-group textarea{
+
+min-height:130px;
+resize:vertical;
+
+}
+
+.form-group input:focus,
+.form-group textarea:focus{
+
+border-color:#00e5ff;
+box-shadow:0 0 0 3px rgba(0,229,255,.15);
+
+}
+
+.form-group label{
+
+position:absolute;
+left:16px;
+top:16px;
+color:#8a949d;
+font-size:15px;
+pointer-events:none;
+transition:.2s ease;
+background:#0d1117;
+padding:0 6px;
+
+}
+
+.form-group input:focus + label,
+.form-group input:not(:placeholder-shown) + label,
+.form-group textarea:focus + label,
+.form-group textarea:not(:placeholder-shown) + label{
+
+top:-10px;
+font-size:12px;
+color:#00e5ff;
+
+}
+
+.form-submit{
+
+width:100%;
+padding:17px;
+border:none;
+border-radius:50px;
+background:linear-gradient(90deg,#00e5ff,#00b8cc);
+color:#000;
+font-weight:700;
+font-size:16px;
+cursor:pointer;
+transition:.35s;
+letter-spacing:.3px;
+
+}
+
+.form-submit:hover{
+
+transform:translateY(-4px);
+box-shadow:0 12px 30px rgba(0,229,255,.35);
+
+}
+
+.form-submit:disabled{
+
+opacity:.6;
+cursor:not-allowed;
+transform:none;
+
+}
+
+.form-status{
+
+margin-top:18px;
+font-size:14.5px;
+border-radius:10px;
+padding:14px 16px;
+display:none;
+
+}
+
+.form-status.show{
+
+display:block;
+
+}
+
+.form-status.ok{
+
+background:rgba(0,229,255,.1);
+border:1px solid rgba(0,229,255,.35);
+color:#7ff2ff;
+
+}
+
+.form-status.err{
+
+background:rgba(255,80,80,.1);
+border:1px solid rgba(255,80,80,.35);
+color:#ff9d9d;
+
+}
+
+.contact-side{
+
+display:flex;
+flex-direction:column;
+gap:20px;
+
+}
+
+@media(max-width:900px){
+
+.contact-wrap{
+
+grid-template-columns:1fr;
+
+}
+
+
+
+.hero h1{
+font-size:42px;
+}
+
+.about{
+
+grid-template-columns:1fr;
+
+}
+
+.stats{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+header{
+
+flex-direction:column;
+
+}
+
+nav{
+
+margin-top:15px;
+
+}
+
+nav a{
+
+margin:10px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+Quick Print
+</div>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#price">Price</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>Premium Printing Solution</h1>
+
+<p>
+
+Fast Xerox, Colour Print,
+Scanning, Lamination,
+Binding, Passport Photo,
+Online Form & Digital Services.
+
+</p>
+
+<a href="#services" class="btn">
+
+Explore Now
+
+</a>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2 class="title">
+
+Our Services
+
+</h2>
+
+<div class="services">
+
+<div class="card">
+
+<h3>Black & White Xerox</h3>
+
+<p>
+
+Fast high quality
+photocopy service.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Colour Xerox</h3>
+
+<p>
+
+Premium quality
+colour copies.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Printout</h3>
+
+<p>
+
+PDF, Word,
+Photos & Documents.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Scanning</h3>
+
+<p>
+
+High resolution
+document scanning.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Lamination</h3>
+
+<p>
+
+Protect your important
+documents.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Binding</h3>
+
+<p>
+
+Spiral & Book
+Binding.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">
+
+About Quick Print
+
+</h2>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=900">
+
+<div>
+
+<p>
+
+Quick Print provides
+professional printing,
+photocopy,
+lamination,
+binding,
+passport photo,
+online services and
+digital documentation
+with affordable pricing
+and premium quality.
+
+</p>
+
+<div class="stats">
+
+<div class="stat">
+
+<h2>5+</h2>
+
+<p>Years</p>
+
+</div>
+
+<div class="stat">
+
+<h2>5000+</h2>
+
+<p>Customers</p>
+
+</div>
+
+<div class="stat">
+
+<h2>100%</h2>
+
+<p>Quality</p>
+
+</div>
+
+<div class="stat">
+
+<h2>24/7</h2>
+
+<p>Support</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<section id="gallery">
+
+<h2 class="title">Our Gallery</h2>
+
+<div class="services">
+
+<div class="card">
+<img src="https://picsum.photos/500/350?1" style="width:100%;border-radius:15px;">
+<h3>Colour Printing</h3>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/500/350?2" style="width:100%;border-radius:15px;">
+<h3>Document Xerox</h3>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/500/350?3" style="width:100%;border-radius:15px;">
+<h3>Lamination</h3>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/500/350?4" style="width:100%;border-radius:15px;">
+<h3>Binding</h3>
+</div>
+
+</div>
+
+</section>
+
+<section id="price">
+
+<h2 class="title">Price List</h2>
+
+<table style="width:100%;border-collapse:collapse;background:#161b22;border-radius:15px;overflow:hidden;">
+
+<tr style="background:#00e5ff;color:#000;">
+<th style="padding:18px;">Service</th>
+<th>Price</th>
+</tr>
+
+<tr>
+<td style="padding:16px;">Black & White Xerox</td>
+<td>₹2</td>
+</tr>
+
+<tr>
+<td style="padding:16px;">Colour Xerox</td>
+<td>₹10</td>
+</tr>
+
+<tr>
+<td style="padding:16px;">Printout</td>
+<td>₹3</td>
+</tr>
+
+<tr>
+<td style="padding:16px;">Scan</td>
+<td>₹10</td>
+</tr>
+
+<tr>
+<td style="padding:16px;">Lamination</td>
+<td>₹30</td>
+</tr>
+
+<tr>
+<td style="padding:16px;">Binding</td>
+<td>₹50</td>
+</tr>
+
+<td style="padding:16px;">PVC Card </td>
+<td>₹75</td>
+</tr>
+
+</table>
+
+</section>
+
+<section>
+
+<h2 class="title">Customer Reviews</h2>
+
+<div class="services">
+
+<div class="card">
+
+★★★★★
+
+<h3>Rahul Patil</h3>
+
+<p>
+
+Excellent Xerox Quality.
+Very Fast Service.
+
+</p>
+
+</div>
+
+<div class="card">
+
+★★★★★
+
+<h3>Sneha Joshi</h3>
+
+<p>
+
+Affordable Price
+and Friendly Staff.
+
+</p>
+
+</div>
+
+<div class="card">
+
+★★★★★
+
+<h3>Amit Deshmukh</h3>
+
+<p>
+
+Highly Recommended
+Printing Shop.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">
+
+Contact Us
+
+</h2>
+
+<div class="contact-wrap">
+
+<div class="contact-side">
+
+<div class="card">
+
+<h3>Address</h3>
+
+<p>
+
+Vasmat Road in  Shri Shivaji Engineering College, Parbhani, Maharashtra 431401
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Phone</h3>
+
+<p>
+
++91 7498071940
+
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Email</h3>
+
+<p>
+
+info@quickprint.com
+
+</p>
+
+</div>
+
+</div>
+
+<div class="contact-form">
+
+<h3>Send us a message</h3>
+<p class="sub">Have an order or a query? Fill this out and it'll land straight in our inbox.</p>
+
+<form id="quickPrintForm">
+
+<input type="hidden" name="access_key" value="0edd60b2-023a-4527-9f5b-2037141145a0">
+<input type="hidden" name="subject" value="New message from Quick Print website">
+<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+<div class="form-group">
+<input type="text" name="name" id="qp-name" placeholder=" " required>
+<label for="qp-name">Your Name</label>
+</div>
+
+<div class="form-group">
+<input type="email" name="email" id="qp-email" placeholder=" " required>
+<label for="qp-email">Your Email</label>
+</div>
+
+<div class="form-group">
+<input type="tel" name="mobile" id="qp-mobile" placeholder=" " pattern="[0-9+ -]{7,15}" required>
+<label for="qp-mobile">Mobile Number</label>
+</div>
+
+<div class="form-group">
+<textarea name="message" id="qp-message" placeholder=" " required></textarea>
+<label for="qp-message">Message</label>
+</div>
+
+<button type="submit" class="form-submit" id="qp-submit-btn">Submit Form</button>
+
+<div class="form-status" id="qp-form-status"></div>
+
+</form>
+
+</div>
+
+</div>
+
+<br><br>
+
+<iframe
+
+src="https://maps.google.com/maps?q=Parbhani&t=&z=13&ie=UTF8&iwloc=&output=embed"
+
+width="100%"
+
+height="450"
+
+style="border:0;border-radius:15px;">
+
+</iframe>
+
+</section>
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/917498071940?text=Hello%20Quick%20Print!%20I%20would%20like%20to%20know%20more%20about%20your%20printing%20services.%0A%0A-%20Team%20Quick%20Print" target="_blank"
+style="
+position:fixed;
+bottom:25px;
+right:25px;
+width:65px;
+height:65px;
+background:#25D366;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:30px;
+text-decoration:none;
+color:white;
+box-shadow:0 10px 25px rgba(0,0,0,.4);
+z-index:9999;
+transition:.3s;
+">
+
+💬
+
+</a>
+
+<!-- Scroll Top Button -->
+
+<button id="topBtn"
+style="
+position:fixed;
+bottom:100px;
+right:28px;
+width:55px;
+height:55px;
+border:none;
+border-radius:50%;
+background:#00e5ff;
+color:#000;
+font-size:22px;
+cursor:pointer;
+display:none;
+font-weight:bold;
+">
+
+↑
+
+</button>
+
+<footer
+style="
+background:#111;
+padding:60px 8%;
+text-align:center;
+margin-top:80px;
+">
+
+<h2 style="color:#00e5ff;">
+Quick Print
+</h2>
+
+<p style="margin:20px 0;color:#bbb;">
+
+Professional Printing,
+Photocopy,
+Scanning,
+Binding,
+Lamination &
+Digital Services.
+
+</p>
+
+<div style="
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+margin:30px 0;
+">
+
+<a href="#" style="color:white;text-decoration:none;">
+Facebook
+</a>
+
+<a href="#" style="color:white;text-decoration:none;">
+Instagram
+</a>
+
+<a href="#" style="color:white;text-decoration:none;">
+WhatsApp
+</a>
+
+<a href="#" style="color:white;text-decoration:none;">
+Google Maps
+</a>
+
+</div>
+
+<hr
+style="
+border:0;
+height:1px;
+background:#333;
+margin:30px 0;
+">
+
+<p style="color:#888;">
+
+© 2026 Quick Print
+
+All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script>
+
+// Sticky Header
+
+window.addEventListener("scroll",()=>{
+
+let header=document.querySelector("header");
+
+if(window.scrollY>50){
+
+header.style.background="#000";
+
+}else{
+
+header.style.background="rgba(0,0,0,.65)";
+
+}
+
+});
+
+// Scroll Button
+
+let topBtn=document.getElementById("topBtn");
+
+window.onscroll=function(){
+
+if(document.body.scrollTop>300 ||
+
+document.documentElement.scrollTop>300){
+
+topBtn.style.display="block";
+
+}else{
+
+topBtn.style.display="none";
+
+}
+
+}
+
+topBtn.onclick=function(){
+
+window.scrollTo({
+
+top:0,
+
+behavior:"smooth"
+
+});
+
+}
+
+// Reveal Animation
+
+const observer=new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.style.opacity="1";
+
+entry.target.style.transform="translateY(0px)";
+
+}
+
+});
+
+});
+
+document.querySelectorAll("section,.card").forEach(el=>{
+
+el.style.opacity="0";
+
+el.style.transform="translateY(60px)";
+
+el.style.transition="1s";
+
+observer.observe(el);
+
+});
+
+// Counter Animation
+
+document.querySelectorAll(".stat h2").forEach(counter=>{
+
+let target=parseInt(counter.innerText);
+
+if(isNaN(target)) return;
+
+let count=0;
+
+let speed=target/80;
+
+function update(){
+
+count+=speed;
+
+if(count<target){
+
+counter.innerText=Math.floor(count)+"+";
+
+requestAnimationFrame(update);
+
+}else{
+
+counter.innerText=target+"+";
+
+}
+
+}
+
+update();
+
+});
+
+// Contact Form - Web3Forms Submission
+
+const qpForm=document.getElementById("quickPrintForm");
+const qpBtn=document.getElementById("qp-submit-btn");
+const qpStatus=document.getElementById("qp-form-status");
+
+qpForm.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+qpBtn.disabled=true;
+qpBtn.textContent="Sending...";
+qpStatus.className="form-status";
+
+const formData=new FormData(qpForm);
+const payload=Object.fromEntries(formData.entries());
+
+fetch("https://api.web3forms.com/submit",{
+
+method:"POST",
+headers:{
+
+"Content-Type":"application/json",
+Accept:"application/json"
+
+},
+body:JSON.stringify(payload)
+
+})
+.then(res=>res.json())
+.then(data=>{
+
+if(data.success){
+
+qpStatus.textContent="Thank you! Your message has been sent. We'll get back to you soon.";
+qpStatus.classList.add("show","ok");
+qpForm.reset();
+
+}else{
+
+qpStatus.textContent="Something went wrong. Please try again or call us directly.";
+qpStatus.classList.add("show","err");
+
+}
+
+})
+.catch(()=>{
+
+qpStatus.textContent="Network error. Please check your connection and try again.";
+qpStatus.classList.add("show","err");
+
+})
+.finally(()=>{
+
+qpBtn.disabled=false;
+qpBtn.textContent="Submit Form";
+
+});
+
+});
+
+// Loading Animation
+
+window.onload=function(){
+
+document.body.style.opacity="0";
+
+setTimeout(()=>{
+
+document.body.style.transition="1s";
+
+document.body.style.opacity="1";
+
+},100);
+
+}
+
+</script>
+
+</body>
+</html>
